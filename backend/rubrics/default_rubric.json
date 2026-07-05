@@ -1,0 +1,41 @@
+{
+  "id": "general_algorithm_v1",
+  "title": "General Algorithm & Flowchart Rubric",
+  "criteria": [
+    {
+      "id": "correctness",
+      "name": "Logical Correctness",
+      "description": "Does the algorithm/flowchart correctly solve the stated problem without logical errors?",
+      "max_score": 10,
+      "weight": 0.3
+    },
+    {
+      "id": "structure",
+      "name": "Structure & Flow",
+      "description": "Is the control flow (sequence, decisions, loops) clear, well-ordered, and free of dead ends or unreachable branches?",
+      "max_score": 10,
+      "weight": 0.25
+    },
+    {
+      "id": "completeness",
+      "name": "Completeness",
+      "description": "Does the solution handle all required cases, including edge cases and termination conditions?",
+      "max_score": 10,
+      "weight": 0.2
+    },
+    {
+      "id": "efficiency",
+      "name": "Efficiency",
+      "description": "Is the approach reasonably efficient in time/space, avoiding redundant steps?",
+      "max_score": 10,
+      "weight": 0.15
+    },
+    {
+      "id": "readability",
+      "name": "Readability & Clarity",
+      "description": "Are labels, variable names, and steps clear and unambiguous to a reader?",
+      "max_score": 10,
+      "weight": 0.1
+    }
+  ]
+}

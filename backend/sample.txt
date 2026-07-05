@@ -1,0 +1,12 @@
+START
+INPUT array, target
+SET low = 0
+SET high = length(array) - 1
+WHILE low <= high
+    SET mid = (low + high) / 2
+    IF array[mid] == target
+        RETURN mid
+    END IF
+END WHILE
+RETURN -1
+END

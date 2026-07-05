@@ -1,0 +1,16 @@
+﻿# Python
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Environment secrets
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Debug/scratch files from development
+backend/debug_*.png
+backend/test_ocr.py
+backend/test_shapes.py
