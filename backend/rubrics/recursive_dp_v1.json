@@ -1,0 +1,41 @@
+{
+  "id": "recursive_dp_v1",
+  "title": "Recursive & Dynamic Programming Rubric",
+  "criteria": [
+    {
+      "id": "base_case",
+      "name": "Base Case Correctness",
+      "description": "Are all necessary base cases identified and correctly implemented? Would the recursion actually terminate for all valid inputs, or is there a risk of infinite recursion or a missing edge case?",
+      "max_score": 10,
+      "weight": 0.25
+    },
+    {
+      "id": "recurrence_correctness",
+      "name": "Recurrence Relation Correctness",
+      "description": "Does the recursive case correctly break the problem into smaller subproblems and correctly combine their results to solve the original problem?",
+      "max_score": 10,
+      "weight": 0.25
+    },
+    {
+      "id": "overlapping_subproblems",
+      "name": "Overlapping Subproblems Handling",
+      "description": "If this problem has overlapping subproblems, does the solution use memoization or tabulation to avoid redundant recomputation? If it's plain recursion without this, is that appropriate for the problem, or a missed optimization?",
+      "max_score": 10,
+      "weight": 0.2
+    },
+    {
+      "id": "complexity",
+      "name": "Complexity Analysis",
+      "description": "What is the actual time and space complexity, considering both the recursion itself and any memoization/tabulation structures used? Is this complexity reasonable for the problem being solved?",
+      "max_score": 10,
+      "weight": 0.2
+    },
+    {
+      "id": "readability",
+      "name": "Readability & Clarity",
+      "description": "Are labels, variable names, and steps clear and unambiguous to a reader, especially the recursive structure and what each subproblem represents?",
+      "max_score": 10,
+      "weight": 0.1
+    }
+  ]
+}

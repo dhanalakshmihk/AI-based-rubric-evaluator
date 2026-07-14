@@ -1,0 +1,41 @@
+{
+  "id": "sorting_algorithm_v1",
+  "title": "Sorting Algorithm Rubric",
+  "criteria": [
+    {
+      "id": "correctness",
+      "name": "Sort Correctness",
+      "description": "Does the algorithm correctly sort all elements into the right order, including handling duplicate values and already-sorted or reverse-sorted input?",
+      "max_score": 10,
+      "weight": 0.3
+    },
+    {
+      "id": "complexity",
+      "name": "Complexity Analysis",
+      "description": "What is the actual time complexity (best/average/worst case) and space complexity of this approach? Is the complexity appropriate for a sorting algorithm, and does the implementation match the claimed/expected complexity for this approach?",
+      "max_score": 10,
+      "weight": 0.25
+    },
+    {
+      "id": "stability",
+      "name": "Stability & In-Place Behavior",
+      "description": "Is the sort stable (preserves relative order of equal elements) where relevant? Does it sort in-place or use significant extra space, and is that appropriate for the approach taken?",
+      "max_score": 10,
+      "weight": 0.2
+    },
+    {
+      "id": "structure",
+      "name": "Structure & Flow",
+      "description": "Is the control flow (loops, recursion, partitioning/merging steps) clear, well-ordered, and free of dead ends or unreachable branches?",
+      "max_score": 10,
+      "weight": 0.15
+    },
+    {
+      "id": "readability",
+      "name": "Readability & Clarity",
+      "description": "Are labels, variable names, and steps clear and unambiguous to a reader?",
+      "max_score": 10,
+      "weight": 0.1
+    }
+  ]
+}

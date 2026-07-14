@@ -1,0 +1,17 @@
+START
+INPUT graph, startNode
+CREATE queue
+CREATE visited SET
+ADD startNode TO queue
+ADD startNode TO visited
+WHILE queue IS NOT EMPTY
+    SET current = REMOVE FROM queue
+    PRINT current
+    FOR each neighbor OF current
+        IF neighbor NOT IN visited
+            ADD neighbor TO visited
+            ADD neighbor TO queue
+        END IF
+    END FOR
+END WHILE
+END

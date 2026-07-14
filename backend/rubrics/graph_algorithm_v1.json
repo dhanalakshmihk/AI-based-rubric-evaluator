@@ -1,0 +1,41 @@
+{
+  "id": "graph_algorithm_v1",
+  "title": "Graph Algorithm Rubric",
+  "criteria": [
+    {
+      "id": "traversal_correctness",
+      "name": "Traversal Correctness",
+      "description": "Does the algorithm correctly visit/process nodes and edges according to its intended strategy (e.g., BFS explores level by level, DFS explores depth-first, Dijkstra always expands the minimum-distance node)?",
+      "max_score": 10,
+      "weight": 0.3
+    },
+    {
+      "id": "visited_tracking",
+      "name": "Visited-Node & Cycle Handling",
+      "description": "Does the algorithm correctly track visited nodes to avoid reprocessing them? Would it handle cycles in the graph correctly without infinite looping?",
+      "max_score": 10,
+      "weight": 0.25
+    },
+    {
+      "id": "data_structure_choice",
+      "name": "Data Structure Choice",
+      "description": "Is the choice of data structure (queue, stack, priority queue, adjacency list/matrix) appropriate and correctly used for this specific graph algorithm?",
+      "max_score": 10,
+      "weight": 0.2
+    },
+    {
+      "id": "complexity",
+      "name": "Complexity Analysis",
+      "description": "What is the actual time and space complexity in terms of the number of vertices (V) and edges (E)? Is this complexity appropriate for the algorithm and data structures used?",
+      "max_score": 10,
+      "weight": 0.15
+    },
+    {
+      "id": "readability",
+      "name": "Readability & Clarity",
+      "description": "Are labels, variable names, and steps clear and unambiguous to a reader, especially around what each node/edge represents?",
+      "max_score": 10,
+      "weight": 0.1
+    }
+  ]
+}

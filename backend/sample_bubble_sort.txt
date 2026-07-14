@@ -1,0 +1,12 @@
+START
+INPUT array
+SET n = length(array)
+FOR i = 0 TO n - 1
+    FOR j = 0 TO n - i - 1
+        IF array[j] > array[j + 1]
+            SWAP array[j] AND array[j + 1]
+        END IF
+    END FOR
+END FOR
+PRINT array
+END

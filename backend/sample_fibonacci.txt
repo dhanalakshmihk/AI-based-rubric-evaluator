@@ -1,0 +1,8 @@
+START
+FUNCTION fib(n)
+    IF n <= 1
+        RETURN n
+    END IF
+    RETURN fib(n - 1) + fib(n - 2)
+END FUNCTION
+END
